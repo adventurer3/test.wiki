@@ -1,7 +1,7 @@
 Настройка 2FA для SSH с помощью OpenOTP virtual appliance.
 Скачиваем с сайта производителя http://www.rcdevs.com/downloads/ 
 OpenOTP Virtual Appliance (OpenLDAP - OVF) для VirtualBox. Разворачиваем его у себя на машине. (при первом запуске происходит инициализация)
-Заходим администратором (admin) https://<myadress>/admin/index.php
+Заходим администратором (admin) https://myadress/admin/index.php
 Создаем тестового пользователя testuser
  
 Добавляем ему OTP токен
