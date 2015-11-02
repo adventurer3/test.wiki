@@ -2,8 +2,10 @@
 Скачиваем с сайта производителя http://www.rcdevs.com/downloads/ 
 OpenOTP Virtual Appliance (OpenLDAP - OVF) для VirtualBox. Разворачиваем его у себя на машине. (при первом запуске происходит инициализация)
 Заходим администратором (admin) https://myadress/admin/index.php
-Создаем тестового пользователя testuser
- 
+Создаем тестового пользователя testuser.
+
+![](http://www.pictureshack.ru/images/19167_image001.png)
+
 Добавляем ему OTP токен
  
  
