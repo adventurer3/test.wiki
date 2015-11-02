@@ -8,7 +8,8 @@ OpenOTP Virtual Appliance (OpenLDAP - OVF) для VirtualBox. Разворачи
 ![](http://www.pictureshack.ru/images/63837_image003.png)
 Добавляем ему OTP токен
  
- 
+![](http://www.pictureshack.ru/images/93514_image005.png)
+![](http://www.pictureshack.ru/images/98865_image007.png) 
  
 Полученный SecretKey и Pin вводим в дальнейшем в мобильное приложение для получения одноразового пароля (к примеру Droid OTP)
 Разворачиваем еще одну виртуальную машину (CentOS7.1). На нее устанавливается с сайта производителя http://www.rcdevs.com/downloads/ libopenotp-1.0.11 и pam_openotp-1.0.11  с учетом особенностей описанных в INSTALL.
