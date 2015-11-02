@@ -1,0 +1,15 @@
+Настройка 2FA для SSH с помощью OpenOTP virtual appliance.
+Скачиваем с сайта производителя http://www.rcdevs.com/downloads/ 
+OpenOTP Virtual Appliance (OpenLDAP - OVF) для VirtualBox. Разворачиваем его у себя на машине. (при первом запуске происходит инициализация)
+Заходим администратором (admin) https://<myadress>/admin/index.php
+Создаем тестового пользователя testuser
+ 
+Добавляем ему OTP токен
+ 
+ 
+ 
+Полученный SecretKey и Pin вводим в дальнейшем в мобильное приложение для получения одноразового пароля (к примеру Droid OTP)
+Разворачиваем еще одну виртуальную машину (CentOS7.1). На нее устанавливается с сайта производителя http://www.rcdevs.com/downloads/ libopenotp-1.0.11 и pam_openotp-1.0.11  с учетом особенностей описанных в INSTALL.
+Настраиваем PAM и OpenSSH server согласно документации OpenSSH.howto
+
+Теперь после после обращения по ssh к данной машине тестовым пользователем будет использоваться 2FA.
