@@ -5,7 +5,7 @@ OpenOTP Virtual Appliance (OpenLDAP - OVF) для VirtualBox. Разворачи
 Создаем тестового пользователя testuser.
 
 ![](http://www.pictureshack.ru/images/19167_image001.png)
-
+![](http://www.pictureshack.ru/images/63837_image003.png)
 Добавляем ему OTP токен
  
  
